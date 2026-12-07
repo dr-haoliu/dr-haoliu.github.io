@@ -6,7 +6,6 @@ author: Hao Liu
 description: Where self-improving AI agents belong in clinical research, and the standards their sandbox and evaluation need first.
 tags: ai clinical-research
 categories: essays
-giscus_comments: true
 _styles: "li[id^='ref-'] { scroll-margin-top: 66px; }"
 ---
 
